@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Farm Care AI | Smart Agriculture</title>
+    <meta name="description" content="Farm Care AI helps farmers explore crop health through intelligent leaf image analysis.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="container nav-inner">
+
+        <a href="#home" class="logo">
+            <span class="logo-mark">🌿</span>
+            Farm Care <span class="logo-ai">AI</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#features">Features</a>
+            <a href="#technology">Technology</a>
+            <a href="#upload" class="nav-cta">Try Detection ↗</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">🌱 AI POWERED SMART AGRICULTURE</div>
+
+            <h1>
+                A healthier crop starts with
+                <span>early detection.</span>
+            </h1>
+
+            <p class="hero-description">
+                Farm Care AI helps identify possible crop diseases
+                through leaf image analysis. Explore intelligent
+                insights and crop-care guidance in one place.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#upload" class="btn-primary">
+                    Analyze a leaf <span>→</span>
+                </a>
+
+                <a href="#about" class="text-link">
+                    Explore the project
+                </a>
+            </div>
+
+            <div class="hero-note">
+                ✓ Built for preliminary crop-health assistance
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <img
+                class="hero-photo"
+                src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1100&q=85"
+                alt="Green agricultural farmland">
+
+            <div class="photo-caption">
+                <small>SMART AGRICULTURE</small>
+                <strong>Technology meets farming.</strong>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="intro" id="about">
+    <div class="container intro-grid">
+
+        <div>
+            <div class="eyebrow light-eyebrow">ABOUT OUR PROJECT</div>
+            <h2>Bringing intelligent technology closer to farmers.</h2>
+        </div>
+
+        <p>
+            Farm Care AI is a web-based crop disease detection
+            platform designed to help farmers explore crop health.
+            It combines Artificial Intelligence, Machine Learning
+            and image processing to analyze crop leaf photographs
+            and provide possible disease classifications and
+            general prevention guidance.
+        </p>
+
+    </div>
+</section>
+
+<!-- IMAGE UPLOAD -->
+<section class="upload-section" id="upload">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="eyebrow">CROP HEALTH ANALYSIS</div>
+            <h2>Start with a simple leaf image.</h2>
+            <p>
+                Upload a clear photograph of a crop leaf
+                to preview your image before AI analysis.
+            </p>
+        </div>
+
+        <div class="upload-layout">
+
+            <div class="upload-box" id="uploadBox">
+
+                <div class="upload-icon">☁️</div>
+
+                <h3>Upload crop leaf image</h3>
+
+                <p>Drag and drop your image here or browse files</p>
+
+                <label for="leafImage" class="upload-button">
+                    Choose an image
+                </label>
+
+                <input
+                    type="file"
+                    id="leafImage"
+                    class="file-input"
+                    accept="image/jpeg,image/png">
+
+                <p class="file-support">Supported: JPG, JPEG, PNG (Max 5 MB)</p>
+
+                <img id="preview" alt="Selected crop leaf preview">
+
+                <p id="fileName" aria-live="polite"></p>
+
+                <button id="removeImage" class="remove-button hidden" type="button">
+                    Remove image
+                </button>
+
+                <button id="analyzeButton" class="analyze-button hidden" type="button">
+                    Analyze Image →
+                </button>
+
+                <p id="statusMessage" class="status-message" aria-live="polite"></p>
+
+            </div>
+
+            <div class="upload-info">
+
+                <h3>How does it work?</h3>
+
+                <p>
+                    A trained CNN-based image classification model
+                    can examine visual patterns in crop leaves
+                    and identify supported disease categories.
+                </p>
+
+                <ul class="info-list">
+                    <li><span>✓</span> Upload a clear leaf photograph.</li>
+                    <li><span>✓</span> Image preprocessing using OpenCV.</li>
+                    <li><span>✓</span> CNN-based disease classification.</li>
+                    <li><span>✓</span> View prediction and confidence score.</li>
+                    <li><span>✓</span> Receive general crop-care suggestions.</li>
+                </ul>
+
+                <div class="info-warning">
+                    <strong>Note:</strong> Image preview is available now.
+                    Actual disease predictions require connecting a trained AI model.
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+    <div class="container feature-layout">
+
+        <div class="feature-intro">
+            <div class="eyebrow">WHAT WE OFFER</div>
+            <h2>More than disease detection.</h2>
+            <p>
+                A connected approach to crop-health identification,
+                agricultural information and digital record management.
+            </p>
+        </div>
+
+        <div class="feature-list">
+
+            <article class="feature-item">
+                <div class="feature-icon">🔍</div>
+                <div>
+                    <h3>AI Disease Detection</h3>
+                    <p>Analyze supported crop leaf images using a trained CNN classification model.</p>
+                </div>
+            </article>
+
+            <article class="feature-item">
+                <div class="feature-icon">📊</div>
+                <div>
+                    <h3>Confidence Score</h3>
+                    <p>Display the model's confidence score alongside its predicted disease category.</p>
+                </div>
+            </article>
+
+            <article class="feature-item">
+                <div class="feature-icon">🌿</div>
+                <div>
+                    <h3>Crop Care Guidance</h3>
+                    <p>Explore general information about crop care and disease prevention.</p>
+                </div>
+            </article>
+
+            <article class="feature-item">
+                <div class="feature-icon">📷</div>
+                <div>
+                    <h3>Easy Image Upload</h3>
+                    <p>Upload crop photographs through a simple and user-friendly interface.</p>
+                </div>
+            </article>
+
+            <article class="feature-item">
+                <div class="feature-icon">📱</div>
+                <div>
+                    <h3>Responsive Design</h3>
+                    <p>Access the platform from desktops, tablets and mobile devices.</p>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- WORKFLOW -->
+<section class="workflow">
+    <div class="container">
+
+        <div class="workflow-heading">
+            <div class="eyebrow">SIMPLE PROCESS</div>
+            <h2>How Farm Care AI works.</h2>
+            <p>A simple workflow designed for easier crop-health exploration.</p>
+        </div>
+
+        <div class="workflow-grid">
+
+            <div class="step">
+                <div class="step-number">01</div>
+                <h3>Upload Image</h3>
+                <p>Select a clear photograph of a crop leaf.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <h3>Preprocessing</h3>
+                <p>Prepare the image for model analysis.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <h3>AI Analysis</h3>
+                <p>Analyze the image using a trained AI model.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">04</div>
+                <h3>Get Results</h3>
+                <p>View the predicted category and confidence.</p>
+            </div>
+
+            <div class="step">
+                <div class="step-number">05</div>
+                <h3>Crop Guidance</h3>
+                <p>Explore possible care and prevention guidance.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- TECHNOLOGY -->
+<section class="technology" id="technology">
+    <div class="container">
+
+        <div class="eyebrow">OUR TECHNOLOGY</div>
+        <h2>Powered by modern technology.</h2>
+
+        <p class="technology-description">
+            Technologies planned for the Farm Care AI platform.
+        </p>
+
+        <div class="tech-grid">
+
+            <div class="tech-item">
+                <span>Frontend</span>
+                <strong>HTML5 & CSS3</strong>
+            </div>
+
+            <div class="tech-item">
+                <span>Programming</span>
+                <strong>JavaScript</strong>
+            </div>
+
+            <div class="tech-item">
+                <span>Artificial Intelligence</span>
+                <strong>Python</strong>
+            </div>
+
+            <div class="tech-item">
+                <span>Machine Learning</span>
+                <strong>TensorFlow / CNN</strong>
+            </div>
+
+            <div class="tech-item">
+                <span>Image Processing</span>
+                <strong>OpenCV</strong>
+            </div>
+
+            <div class="tech-item">
+                <span>Backend (Planned)</span>
+                <strong>Flask / Python</strong>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT DETAILS -->
+<section class="project-details">
+    <div class="container details-grid">
+
+        <div>
+            <div class="detail-label">OUR MISSION</div>
+            <h2>Supporting smarter farming.</h2>
+            <p>
+                Our mission is to make crop-health information
+                easier to explore through accessible digital tools
+                and intelligent image analysis.
+            </p>
+        </div>
+
+        <div>
+            <div class="detail-label">OUR VISION</div>
+            <h2>A smarter agricultural future.</h2>
+            <p>
+                We aim to bring useful technology closer to farmers
+                and support informed decisions about crop health.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+
+        <div class="footer-top">
+
+            <div>
+                <h3>🌿 Farm Care AI</h3>
+                <p>
+                    Smart agriculture through artificial intelligence.
+                    Helping explore healthier crops and smarter farming.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#features">Features</a>
+                <a href="#upload">Try Detection</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> Farm Care AI. All rights reserved.
+        </div>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
